@@ -3,6 +3,8 @@
 ## Nim: 312410131
 ## Kelas: I241A
 
+## Link ClickUp: https://app.clickup.com/90181887809/v/l/6-901817836509-1
+
 # 📱 Alur Antarmuka Aplikasi (UI Walkthrough) - PinkNotes
 
 Berikut adalah penjelasan logika fitur dan visualisasi antarmuka aplikasi **PinkNotes** dari awal hingga integrasi fitur kecerdasan buatan (AI):
